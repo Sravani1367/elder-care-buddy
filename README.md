@@ -107,12 +107,12 @@ Refer to [DEMO_SCRIPT.txt](file:///c:/Users/CHANDINI/Music/AIAgents/adk-workspac
 
 2. In your terminal, navigate into your project folder:
    ```bash
-   cd elder-care-buddy
+   cd elderly-care-buddy
    git init
    git add .
    git commit -m "Initial commit: elder-care-buddy ADK agent"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/elder-care-buddy.git
+   git remote add origin https://github.com/Sravani1367/elderly-care-buddy.git
    git push -u origin main
    ```
 
