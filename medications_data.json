@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Aspirin",
+    "dosage": "81mg",
+    "schedule": "daily at 8 AM"
+  },
+  {
+    "name": "Metformin",
+    "dosage": "500mg",
+    "schedule": "twice daily with meals"
+  }
+]
